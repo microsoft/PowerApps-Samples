@@ -2,7 +2,7 @@
 
 The C# sample demonstrates how to authenticate to the Online Management API and then retrieve all Dataverse environments from your Office 365 tenant.
 
-The sample uses the authentication [helper code](sample-authentication-helper.md) to easily authenticate to Online Management API using the OAuth 2.0 protocol and pass in the access token in header of your request.
+The sample uses the authentication [helper code](RetrieveInstances/HelperCode/AuthenticationHelper.cs) to easily authenticate to Online Management API using the OAuth 2.0 protocol and pass in the access token in header of your request.
 
 ## What this sample does?
 
@@ -26,7 +26,7 @@ Before you can run this sample, make sure that you have:
 To run the sample:
 1. Clone or download this repository.
 2. Double-click the 'dataverse\online-management-api\RetrieveInstances\SampleAppForOnlineAdminAPI.sln' file to open the solution in Visual Studio.
-3. In the **Programs.cs** file, specify a different service URL if the region is not North America. For a list of service URL values for worldwide regions, see [Service URL](get-started-online-management-api.md#service-url).
+3. In the [Program.cs](RetrieveInstances/Program.cs) file, specify a different service URL if the region is not North America. For a list of service URL values for worldwide regions, see [Service URL](get-started-online-management-api.md#service-url).
     ```csharp
     //TODO: Change this value if your Office 365 tenant is in a different region than North America
 
